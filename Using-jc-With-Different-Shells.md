@@ -10,10 +10,10 @@ $ jc date | jello _.epoch
 
 # NGS
 
-# Powershell
+# PowerShell
 You can use the `ConvertFrom-Json` utility to parse JSON output from jc
 ```
-C:> systeminfo | jc --systeminfo | ConvertFrom-Json | $_.os_name
+PS C:> systeminfo | jc --systeminfo | ConvertFrom-Json | $_.os_name
 Microsoft Windows 10 Enterprise
 ```
 > See https://techgenix.com/json-with-powershell/ for more info.
