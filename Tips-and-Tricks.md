@@ -63,10 +63,10 @@ $ env | jc --env -p
 ]
 ```
 
-This output makes it easy to iterate over each key/value pair and match values to predictable key names. But if you don't need that format, try the -r flag:
+This output makes it easy to iterate over each key/value pair and match values to predictable key names. But if you don't need that format, try the `-r` option:
 
 ```
-$ env | jc -rp --env
+$ env | jc --env -p -r
 {
   "TERM_PROGRAM": "Apple_Terminal",
   "SHELL": "/bin/bash",
