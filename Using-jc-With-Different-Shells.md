@@ -11,6 +11,11 @@ $ jc date | jello _.epoch
 # NGS
 
 # Powershell
+You can use the `ConvertFrom-Json` utility to parse JSON output from jc
+```
+c:> systeminfo | jc --systeminfo -p | ConvertFrom-Json | $_.os_name
+Microsoft Windows 10 Enterprise
+```
 
 # cmd.exe (Windows)
 You can use `jq`, `jello`, and other JSON filter utilities on the legacy command line and in batch files
