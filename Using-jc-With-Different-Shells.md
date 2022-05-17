@@ -1,10 +1,11 @@
 # Bash
+You will typically use JSON filter utilities like `jq`, `jello`, `jp`, etc. to work with JSON output in Bash.
 ```
-$ date | jc --date
-{"year":2022,"month":"May","month_num":5,"day":17,"weekday":"Tue","weekday_num":2,"hour":3,"hour_24":15,"minute":37,"second":51,"period":"PM","timezone":"PDT","utc_offset":null,"day_of_year":137,"week_of_year":20,"iso":"2022-05-17T15:37:51","epoch":1652827071,"epoch_utc":null,"timezone_aware":false}
+$ date | jc --date | jq -r .iso
+2022-05-17T15:37:51
 
-$ jc date
-{"year":2022,"month":"May","month_num":5,"day":17,"weekday":"Tue","weekday_num":2,"hour":3,"hour_24":15,"minute":37,"second":51,"period":"PM","timezone":"PDT","utc_offset":null,"day_of_year":137,"week_of_year":20,"iso":"2022-05-17T15:37:51","epoch":1652827071,"epoch_utc":null,"timezone_aware":false}
+$ jc date | jello _.epoch
+1652827071
 ```
 
 # NGS
