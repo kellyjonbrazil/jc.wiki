@@ -75,7 +75,7 @@ $ write $myvar[0]['answer'][0]['data']
 > See https://www.oilshell.org/preview/doc/json.html for more info.
 
 # PowerShell
-You can use the `ConvertFrom-Json` utility to parse JSON output from jc
+You can use the `ConvertFrom-Json` utility to parse JSON output from `jc`
 ```
 PS C:> myvar = dig www.google.com | jc --dig | ConvertFrom-Json
 PS C:> Write-Output $myvar[0].answer[0].data
