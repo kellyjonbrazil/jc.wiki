@@ -35,7 +35,7 @@ C:> dir | jc --dir | jq .[3].size
 You can use the `json read` builtin to read JSON data into a variable
 ```
 $ date | jc --date | json read myvar
-$ myvar['iso']
+$ write $myvar['iso']
 2022-05-17T15:37:51
 ```
 
