@@ -42,3 +42,11 @@ $ write $myvar['iso']
 > See https://www.oilshell.org/preview/doc/json.html for more info.
 
 # Elvish
+You can use the `from-json` builtin to read JSON data into a variable
+```
+$ myvar = date | jc --date | from-json
+$ put $myvar['iso']
+2022-05-17T15:37:51
+```
+
+> See https://elv.sh/ref/builtin.html for more info.
