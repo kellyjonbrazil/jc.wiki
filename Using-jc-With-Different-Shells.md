@@ -16,7 +16,8 @@ $ jc dig www.google.com | jello -r '_.[0].answer[0].data'
 # PowerShell
 You can use the `ConvertFrom-Json` utility to parse JSON output from jc
 ```
-PS C:> dig www.google.com | jc --dig | ConvertFrom-Json | $_.[0].answer[0].data
+PS C:> myvar = dig www.google.com | jc --dig | ConvertFrom-Json
+PS C:> Write-Output $myvar[0].answer[0].data
 64.233.185.104
 ```
 > See https://techgenix.com/json-with-powershell/ for more info.
