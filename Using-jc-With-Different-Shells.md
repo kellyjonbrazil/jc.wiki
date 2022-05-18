@@ -30,7 +30,7 @@ C:> jc dig www.google.com | jello -r "_[0].answer[0].data"
 # Elvish
 You can use the `from-json` builtin to read JSON data into a variable
 ```
-$ myvar = dig www.google.com | jc --dig | from-json
+$ var myvar = (dig www.google.com | jc --dig | from-json)
 $ put $myvar[0]['answer'][0]['data']
 ▶ 64.233.185.104
 ```
