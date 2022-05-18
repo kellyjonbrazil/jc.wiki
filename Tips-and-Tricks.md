@@ -61,7 +61,7 @@ $ env | jc --env -p
     "name": "TERM",
     "value": "xterm-256color"
   },
-...
+  ...
 ]
 ```
 
@@ -73,7 +73,7 @@ $ env | jc --env -p -r
   "TERM_PROGRAM": "Apple_Terminal",
   "SHELL": "/bin/bash",
   "TERM": "xterm-256color",
-...
+  ...
 }
 ```
 
@@ -99,9 +99,9 @@ $ history | jc --history -p
   {
     "line": 1012,
     "command": "jc git log --format=oneline --shortstat | jq"
-  }
+  },
+  ...
 ]
-...
 ```
 
 vs.
@@ -112,6 +112,7 @@ $ history | jc --history -p -r
   "1009": "jc git log | jq",
   "1010": "jc git log --format=full | jq",
   "1011": "jc git log --format=fuller --stat | jq",
-  "1012": "jc git log --format=oneline --shortstat | jq"
+  "1012": "jc git log --format=oneline --shortstat | jq",
+  ...
 }
 ```
