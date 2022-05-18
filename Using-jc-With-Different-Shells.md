@@ -14,6 +14,21 @@ $ echo $myvar
 - `jp` documentation: https://jmespath.org/tutorial.html
 
 # NGS
+In Next Generation Shell, you will typically use the double-backtick "run and parse" syntax with `jc` and built-in features for data filtering and other manipulation. Examples:
+
+    ``jc dig example.com``[0].answer
+    ``jc ifconfig``.the_one({"name": "en0"}).ipv4_addr
+    ``jc ifconfig``.name.filter(/tun/)
+    ``jc ifconfig``.filter({"name": /tun/}).mtu
+
+Notes:
+
+* Non-zero exit code from `jc` will cause an exception to be thrown.
+* The double-backtick will parse any JSON, not just output of `jc`.
+* `the_one()` will throw an exception if there is not exactly one matching item.
+* `.name` and `.mtu` result an array as `.FIELD_NAME` on an array is defined as mapping each element to the given field.
+
+> Next Generation Shell documentation: https://ngs-lang.org/doc/latest/index.html
 
 # PowerShell
 You can use the `ConvertFrom-Json` utility to parse JSON output from jc
