@@ -68,8 +68,9 @@ You can use the `from json` builtin to read JSON data into a variable
 You can use the `json read` builtin to read JSON data into a variable
 ```
 $ dig www.google.com | jc --dig | json read myvar
-$ = myvar[0]['answer'][0]['data']
-(Str)   '64.233.185.104'
+$ json write (myvar[0]['answer'][0]['data']) | json read mydata
+$ echo $mydata
+64.233.185.104
 ```
 
 > See https://www.oilshell.org/preview/doc/json.html for more info.
