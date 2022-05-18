@@ -55,7 +55,11 @@ $ put $myvar[0]['answer'][0]['data']
 > See https://elv.sh/ref/builtin.html for more info.
 
 # Nu Shell
+You can use the `from json` builtin to read JSON data into a variable
+```
+> myvar = dig www.google.com | jc --dig | from json
+> echo $myvar | get 0.answer.0.data
+64.233.185.104
+```
 
-
-
-> See 
+> See https://www.nushell.sh/book/ for more info.
