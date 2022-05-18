@@ -43,6 +43,10 @@ In Next Generation Shell, you will typically use the double-backtick "run and pa
 myvar = ``jc dig www.google.com``[0].answer[0].data
 echo(myvar)
 ```
+Returns:
+```
+64.233.185.104
+```
 
 Filter Examples:
 
