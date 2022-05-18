@@ -30,12 +30,17 @@ To assign the value to a variable you can use the `FOR /F` command.
 ```
 C:> FOR /F "tokens=* USEBACKQ" %i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%i
 C:> ECHO %myvar%
+64.233.185.104
 ```
 
 **In A Batch File**
 ```
 FOR /F "tokens=* USEBACKQ" %%i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%%i
 ECHO %myvar%
+```
+Returns:
+```
+64.233.185.104
 ```
 
 - `jq` documentation: https://devdocs.io/jq/
