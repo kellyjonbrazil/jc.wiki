@@ -90,15 +90,15 @@ $ history | jc --history -p
   },
   {
     "line": 1010,
-    "command": "curl --silent --header \"origin: https://origin.example.com\" --request GET \"https://cors-test.appspot.com/test\" --head "
+    "command": "jc git log --format=full | jq"
   },
   {
     "line": 1011,
-    "command": "curl --silent --header \"origin: https://origin.example.com\" --request GET \"https://cors-test.appspot.com/test\" --head | jc --kv -p"
+    "command": "jc git log --format=fuller --stat | jq"
   },
   {
     "line": 1012,
-    "command": "history | grep"
+    "command": "jc git log --format=oneline --shortstat | jq"
   }
 ]
 ...
@@ -110,9 +110,8 @@ vs.
 $ history | jc --history -p -r
 {
   "1009": "jc git log | jq",
-  "1010": "curl --silent --header \"origin: https://origin.example.com\" --request GET \"https://cors-test.appspot.com/test\" --head ",
-  "1011": "curl --silent --header \"origin: https://origin.example.com\" --request GET \"https://cors-test.appspot.com/test\" --head | jc --kv -p",
-  "1012": "history | grep",
-  "1013": "history | jc --history -p"
+  "1010": "jc git log --format=full | jq",
+  "1011": "jc git log --format=fuller --stat | jq",
+  "1012": "jc git log --format=oneline --shortstat | jq"
 }
 ```
