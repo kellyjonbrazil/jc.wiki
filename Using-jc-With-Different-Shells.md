@@ -73,7 +73,7 @@ $ echo $mydata
 64.233.185.104
 ```
 
-> See https://www.oilshell.org/preview/doc/json.html for more info.
+> See https://www.oilshell.org/release/latest/doc/json.html for more info.
 
 # PowerShell
 You can use the `ConvertFrom-Json` utility to parse JSON output from `jc`
