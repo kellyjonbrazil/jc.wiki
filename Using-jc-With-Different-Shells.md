@@ -7,9 +7,9 @@ $ dig www.google.com | jc --dig | jq -r '.[0].answer[0].data'
 $ jc dig www.google.com | jello -r '_.[0].answer[0].data'
 64.233.185.104
 ```
-> - `jq` documentation: https://devdocs.io/jq/
-  - `jello` documentation: https://github.com/kellyjonbrazil/jello
-  - `jp` documentation: https://jmespath.org/tutorial.html
+- `jq` documentation: https://devdocs.io/jq/
+- `jello` documentation: https://github.com/kellyjonbrazil/jello
+- `jp` documentation: https://jmespath.org/tutorial.html
 
 # NGS
 
