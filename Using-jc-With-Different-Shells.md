@@ -1,10 +1,12 @@
 # Bash
 You will typically use JSON filter utilities like `jq`, `jello`, `jp`, etc. to work with JSON output in Bash.
 ```
-$ dig www.google.com | jc --dig | jq -r '.[0].answer[0].data'
+$ myvar=$(dig www.google.com | jc --dig | jq -r '.[0].answer[0].data')
+$ echo $myvar
 64.233.185.104
 
-$ jc dig www.google.com | jello -r '_.[0].answer[0].data'
+$ myvar=$(jc dig www.google.com | jello -r '_.[0].answer[0].data')
+$ echo $myvar
 64.233.185.104
 ```
 - `jq` documentation: https://devdocs.io/jq/
