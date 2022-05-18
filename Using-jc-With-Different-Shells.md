@@ -7,6 +7,9 @@ $ date | jc --date | jq -r .iso
 $ jc date | jello _.epoch
 1652827071
 ```
+- `jq` documentation: https://devdocs.io/jq/
+- `jello` documentation: https://github.com/kellyjonbrazil/jello
+- `jp` documentation: https://jmespath.org/tutorial.html
 
 # NGS
 
@@ -24,6 +27,9 @@ You can use `jq`, `jello`, and other JSON filter utilities on the legacy command
 C:> dir | jc --dir | jq .[3].size
 54784
 ```
+- `jq` documentation: https://devdocs.io/jq/
+- `jello` documentation: https://github.com/kellyjonbrazil/jello
+- `jp` documentation: https://jmespath.org/tutorial.html
 
 # Oil
 
