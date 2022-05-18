@@ -32,5 +32,13 @@ C:> dir | jc --dir | jq .[3].size
 - `jp` documentation: https://jmespath.org/tutorial.html
 
 # Oil
+You can use the `json read` builtin to read JSON data into a variable
+```
+$ date | jc --date | json read myvar
+$ myvar['iso']
+2022-05-17T15:37:51
+```
+
+> See https://www.oilshell.org/preview/doc/json.html for more info.
 
 # Elvish
