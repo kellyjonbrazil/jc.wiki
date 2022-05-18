@@ -47,6 +47,8 @@ Returns:
 - `jello` documentation: https://github.com/kellyjonbrazil/jello
 - `jp` documentation: https://jmespath.org/tutorial.html
 
+> See https://stackoverflow.com/questions/6359820/how-to-set-commands-output-as-a-variable-in-a-batch-file for more info.
+
 # Elvish
 You can use the `from-json` builtin to read JSON data into a variable
 ```
