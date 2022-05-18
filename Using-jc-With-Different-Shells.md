@@ -22,7 +22,7 @@ Microsoft Windows 10 Enterprise
 > See https://techgenix.com/json-with-powershell/ for more info.
 
 # cmd.exe (Windows)
-You can use `jq`, `jello`, and other JSON filter utilities on the legacy command line and in batch files
+You can use `jq`, `jello`, `jp`, and other JSON filter utilities on the legacy command line and in batch files
 ```
 C:> dir | jc --dir | jq .[3].size
 54784
