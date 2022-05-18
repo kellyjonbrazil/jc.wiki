@@ -38,9 +38,14 @@ You can use the `from-json` builtin to read JSON data into a variable
 > See https://elv.sh/ref/builtin.html for more info.
 
 # NGS
-In Next Generation Shell, you will typically use the double-backtick "run and parse" syntax with `jc` and built-in features for data filtering and other manipulation. Examples:
+In Next Generation Shell, you will typically use the double-backtick "run and parse" syntax with `jc` and built-in features for data filtering and other manipulation.
+```
+myvar = ``jc dig www.google.com``[0].answer[0].data
+echo(myvar)
+```
 
-    ``jc dig example.com``[0].answer
+Filter Examples:
+
     ``jc ifconfig``.the_one({"name": "en0"}).ipv4_addr
     ``jc ifconfig``.name.filter(/tun/)
     ``jc ifconfig``.filter({"name": /tun/}).mtu
