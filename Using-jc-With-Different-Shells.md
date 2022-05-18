@@ -57,7 +57,7 @@ Notes:
 # Nu Shell
 You can use the `from json` builtin to read JSON data into a variable
 ```
-> myvar = dig www.google.com | jc --dig | from json
+> let myvar = (dig www.google.com | jc --dig | from json)
 > echo $myvar | get 0.answer.0.data
 64.233.185.104
 ```
