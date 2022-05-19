@@ -14,6 +14,10 @@ $ echo $myvar
 $ myvar=$(jc dig www.google.com | jello -r '_[0].answer[0].data')
 $ echo $myvar
 64.233.185.104
+
+$ myvar=$(jc dig www.google.com | jp -u '[0].answer[0].data')
+$ echo $myvar
+64.233.185.104
 ```
 
 - `jq` documentation: https://devdocs.io/jq/
