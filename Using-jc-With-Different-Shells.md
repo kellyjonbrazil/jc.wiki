@@ -29,44 +29,6 @@ $ echo $myvar
 and
   [Practical JSON at the Command Line (using Jello)](https://blog.kellybrazil.com/2021/06/24/practical-json-at-the-command-line-using-jello/)
 
-# Windows Command Prompt (`cmd.exe`)
-You can use `jq`, `jello`, `jp`, and other JSON filter utilities on the legacy command line and in batch files
-```
-C:> dig www.google.com | jc --dig | jq -r .[0].answer[0].data
-64.233.185.104
-
-C:> jc dig www.google.com | jello -r _[0].answer[0].data
-64.233.185.104
-
-C:> jc dig www.google.com | jp -u [0].answer[0].data
-64.233.185.104
-```
-
-To assign the value to a variable you can use the `FOR /F` command.
-
-**At The Command Line**
-```
-C:> FOR /F "tokens=* USEBACKQ" %i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%i
-C:> ECHO %myvar%
-64.233.185.104
-```
-
-**In A Batch File**
-```
-FOR /F "tokens=* USEBACKQ" %%i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%%i
-ECHO %myvar%
-```
-Returns:
-```
-64.233.185.104
-```
-
-- `jq` documentation: https://devdocs.io/jq/
-- `jello` documentation: https://github.com/kellyjonbrazil/jello
-- `jp` documentation: https://jmespath.org/tutorial.html
-
-> See https://stackoverflow.com/questions/6359820/how-to-set-commands-output-as-a-variable-in-a-batch-file for more info.
-
 # Elvish
 You can use the `from-json` builtin to read JSON data into a variable
 ```
@@ -133,3 +95,41 @@ PS C:> Write-Output $myvar[0].answer[0].data
 ```
 
 > See https://techgenix.com/json-with-powershell/ for more info.
+
+# Windows Command Prompt (`cmd.exe`)
+You can use `jq`, `jello`, `jp`, and other JSON filter utilities on the legacy command line and in batch files
+```
+C:> dig www.google.com | jc --dig | jq -r .[0].answer[0].data
+64.233.185.104
+
+C:> jc dig www.google.com | jello -r _[0].answer[0].data
+64.233.185.104
+
+C:> jc dig www.google.com | jp -u [0].answer[0].data
+64.233.185.104
+```
+
+To assign the value to a variable you can use the `FOR /F` command.
+
+**At The Command Line**
+```
+C:> FOR /F "tokens=* USEBACKQ" %i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%i
+C:> ECHO %myvar%
+64.233.185.104
+```
+
+**In A Batch File**
+```
+FOR /F "tokens=* USEBACKQ" %%i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%%i
+ECHO %myvar%
+```
+Returns:
+```
+64.233.185.104
+```
+
+- `jq` documentation: https://devdocs.io/jq/
+- `jello` documentation: https://github.com/kellyjonbrazil/jello
+- `jp` documentation: https://jmespath.org/tutorial.html
+
+> See https://stackoverflow.com/questions/6359820/how-to-set-commands-output-as-a-variable-in-a-batch-file for more info.
