@@ -37,6 +37,9 @@ C:> dig www.google.com | jc --dig | jq -r .[0].answer[0].data
 
 C:> jc dig www.google.com | jello -r _[0].answer[0].data
 64.233.185.104
+
+C:> jc dig www.google.com | jp -u [0].answer[0].data
+64.233.185.104
 ```
 
 To assign the value to a variable you can use the `FOR /F` command.
