@@ -20,6 +20,11 @@ $ echo $myvar
 - `jello` documentation: https://github.com/kellyjonbrazil/jello
 - `jp` documentation: https://jmespath.org/tutorial.html
 
+> For more information and examples on using JSON in Bash, see
+  [Practical JSON at the Command Line](https://blog.kellybrazil.com/2021/04/12/practical-json-at-the-command-line/)
+and
+  [Practical JSON at the Command Line (using Jello)](https://blog.kellybrazil.com/2021/06/24/practical-json-at-the-command-line-using-jello/)
+
 # cmd.exe (Windows)
 You can use `jq`, `jello`, `jp`, and other JSON filter utilities on the legacy command line and in batch files
 ```
