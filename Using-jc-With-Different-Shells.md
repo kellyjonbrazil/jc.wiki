@@ -29,7 +29,7 @@ $ echo $myvar
 and
   [Practical JSON at the Command Line (using Jello)](https://blog.kellybrazil.com/2021/06/24/practical-json-at-the-command-line-using-jello/)
 
-# cmd.exe (Windows)
+# Windows Command Prompt (`cmd.exe`)
 You can use `jq`, `jello`, `jp`, and other JSON filter utilities on the legacy command line and in batch files
 ```
 C:> dig www.google.com | jc --dig | jq -r .[0].answer[0].data
