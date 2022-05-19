@@ -99,7 +99,7 @@ You can use the `from json` builtin to read JSON data into a variable
 You can use the `json read` builtin to read JSON data into a variable
 ```
 $ dig www.google.com | jc --dig | json read myvar
-$ json write (myvar[0]['answer'][0]['data']) | json read mydata
+$ var mydata = myvar[0]['answer'][0]['data']
 $ echo $mydata
 64.233.185.104
 ```
