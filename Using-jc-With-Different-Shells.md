@@ -1,6 +1,6 @@
 `jc` can be used with most any shell, but some more modern shells have built-in JSON deserialization support.
-This makes it very easy to assign a specific JSON value to a variable without the need to use tools like `jq`,
-`jello`, `jp`, etc.
+Along with built-in object filtering capabilities this makes it very easy to assign a specific JSON value to
+a variable without the need to use tools like `jq`, `jello`, `jp`, etc.
 
 This article goes over some simple examples of how `jc` can be used in modern and traditional shells.
 
