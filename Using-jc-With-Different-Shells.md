@@ -37,7 +37,7 @@ You can use the `from-json` builtin to read JSON data into a variable
 ▶ 64.233.185.104
 ```
 
-> See https://elv.sh/ref/builtin.html for more info.
+> See https://elv.sh/ref/builtin.html#from-json for more info.
 
 # NGS
 In Next Generation Shell, you will typically use the double-backtick "run and parse" syntax with `jc` and built-in features for data filtering and other manipulation.
