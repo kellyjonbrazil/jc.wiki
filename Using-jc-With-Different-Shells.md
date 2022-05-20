@@ -65,7 +65,7 @@ Notes:
 
 > Next Generation Shell documentation: https://ngs-lang.org/doc/latest/index.html
 
-# Nu Shell
+# Nushell
 You can use the `from json` builtin to read JSON data into a variable
 ```
 > let myvar = (dig www.google.com | jc --dig | from json)
