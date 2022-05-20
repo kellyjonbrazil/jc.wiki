@@ -99,13 +99,13 @@ PS C:> Write-Output $myvar[0].answer[0].data
 # Windows Command Prompt (`cmd.exe`)
 You can use `jq`, `jello`, `jp`, and other JSON filter utilities on the legacy command line and in batch files
 ```
-C:> dig www.google.com | jc --dig | jq -r .[0].answer[0].data
+C:\> dig www.google.com | jc --dig | jq -r .[0].answer[0].data
 64.233.185.104
 
-C:> jc dig www.google.com | jello -r _[0].answer[0].data
+C:\> jc dig www.google.com | jello -r _[0].answer[0].data
 64.233.185.104
 
-C:> jc dig www.google.com | jp -u [0].answer[0].data
+C:\> jc dig www.google.com | jp -u [0].answer[0].data
 64.233.185.104
 ```
 
@@ -113,8 +113,8 @@ To assign the value to a variable you can use the `FOR /F` command.
 
 **At The Command Line**
 ```
-C:> FOR /F "tokens=* USEBACKQ" %i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%i
-C:> ECHO %myvar%
+C:\> FOR /F "tokens=* USEBACKQ" %i IN (`dig www.google.com ^| jc --dig ^| jq -r .[0].answer[0].data`) DO SET myvar=%i
+C:\> ECHO %myvar%
 64.233.185.104
 ```
 
