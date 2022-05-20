@@ -89,8 +89,8 @@ $ echo $mydata
 # PowerShell
 You can use the `ConvertFrom-Json` utility to parse JSON output from `jc`
 ```
-PS C:> $myvar = dig www.google.com | jc --dig | ConvertFrom-Json
-PS C:> Write-Output $myvar[0].answer[0].data
+PS C:\> $myvar = dig www.google.com | jc --dig | ConvertFrom-Json
+PS C:\> Write-Output $myvar[0].answer[0].data
 64.233.185.104
 ```
 
