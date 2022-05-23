@@ -39,6 +39,16 @@ You can use the `from-json` builtin to read JSON data into a variable
 
 > See https://elv.sh/ref/builtin.html#from-json for more info.
 
+# Murex
+You can use either [Index](https://murex.rocks/docs/commands/index.html) or [Element](https://murex.rocks/docs/commands/element.html) notation to access nested values within the JSON variable.
+```
+~ » jc dig www.google.com -> set json myvar
+~ » out $myvar[[0.answer.0.data]]
+64.233.185.104
+```
+
+> See https://murex.rocks/ for more info.
+
 # NGS
 In Next Generation Shell, you will typically use the double-backtick "run and parse" syntax with `jc` and built-in features for data filtering and other manipulation.
 ```
