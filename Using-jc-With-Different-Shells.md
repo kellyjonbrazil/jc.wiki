@@ -40,7 +40,7 @@ You can use the `from-json` builtin to read JSON data into a variable
 > See https://elv.sh/ref/builtin.html#from-json for more info.
 
 # Murex
-You can use either [Index](https://murex.rocks/docs/commands/index.html) or [Element](https://murex.rocks/docs/commands/element.html) notation to access nested values within the JSON variable.
+Murex includes a `cast json` command to convert a string to a JSON data structure. You can also set the object type directly when setting the variable. (e.g. `set json myvar`). Then you can use either [Index](https://murex.rocks/docs/commands/index.html) or [Element](https://murex.rocks/docs/commands/element.html) notation to access nested values within the JSON variable.
 ```
 ~ » jc dig www.google.com -> set json myvar
 ~ » out $myvar[[0.answer.0.data]]
