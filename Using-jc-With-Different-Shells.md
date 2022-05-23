@@ -39,6 +39,28 @@ You can use the `from-json` builtin to read JSON data into a variable
 
 > See https://elv.sh/ref/builtin.html#from-json for more info.
 
+# Fish
+You will typically use JSON filter utilities like `jq`, `jello`, `jp`, etc. to work with JSON output in Fish.
+```
+$ set myvar (dig www.google.com | jc --dig | jq -r '.[0].answer[0].data')
+$ echo $myvar
+64.233.185.104
+
+$ set myvar (jc dig www.google.com | jello -r '_[0].answer[0].data')
+$ echo $myvar
+64.233.185.104
+
+$ set myvar (jc dig www.google.com | jp -u '[0].answer[0].data')
+$ echo $myvar
+64.233.185.104
+```
+
+- `jq` documentation: https://devdocs.io/jq/
+- `jello` documentation: https://github.com/kellyjonbrazil/jello
+- `jp` documentation: https://jmespath.org/tutorial.html
+
+> See https://fishshell.com/docs/current/index.html for more info. 
+
 # Murex
 Murex includes a `cast json` command to convert a string to a JSON data structure. You can also set the object type directly when setting the variable. (e.g. `set json myvar`). Then you can use either [Index](https://murex.rocks/docs/commands/index.html) or [Element](https://murex.rocks/docs/commands/element.html) notation to access nested values within the JSON variable.
 ```
