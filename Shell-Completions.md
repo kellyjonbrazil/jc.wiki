@@ -18,30 +18,30 @@ $ jc -B > /usr/local/etc/bash_completion.d/jc
 % jc -Z > "${fpath[1]}/_jc"
 ```
 
-## Appendix: Initial setup
+# Appendix: Initial setup
 If you don't already have completions set up for your system, see the following for installation and configuration.
 
-### Bash
-#### Fedora/CentOS/Red Hat
+## Bash
+### Fedora/CentOS/Red Hat
 Run the following, then restart your terminal.
 ```
 # yum install bash-completion bash-completion-extras
 ```
-#### Debian/Ubuntu
+### Debian/Ubuntu
 Run the following, then restart your terminal.
 ```
 $ sudo apt update
 $ sudo apt install bash-completion
 ```
-#### macOS
+### macOS
 Run the following two commands, then restart your terminal.
 ```
 $ brew install bash-completion
 $ echo "[ -f /usr/local/etc/bash_completion ] && . /usr/local/etc/bash_completion" >> ~/.bash_profile
 ```
 
-### Zsh
-#### macOS
+## Zsh
+### macOS
 Run the following commands, then restart your terminal.
 ```
 % brew install zsh-completions
