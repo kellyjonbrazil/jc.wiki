@@ -22,7 +22,7 @@ $ jc -B > /usr/local/etc/bash_completion.d/jc
 If you don't already have completions set up for your system, see the following for installation and configuration.
 
 ### Bash
-#### Fedora/CentOS/Red Hat Linux
+#### Fedora/CentOS/Red Hat
 Run the following, then restart your terminal.
 ```
 # yum install bash-completion bash-completion-extras
