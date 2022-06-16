@@ -1,1 +1,1 @@
-Welcome to the jc wiki!
+Welcome to the `jc` wiki!
