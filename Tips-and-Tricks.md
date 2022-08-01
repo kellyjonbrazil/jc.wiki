@@ -307,6 +307,41 @@ $ cat nmap-out.xml | jc --xml -p
 }
 ```
 
+# Common String Conversions
+`jc` comes with converters for common strings found program output, files, etc. including:
+
+- URLs
+- IP Addresses (coming soon)
+- Email Addresses
+- ISO 8601 Datetimes
+- Unix Timestamps
+- JWT token strings
+
+## Example: ISO-8601 Datetime
+
+```
+$ date --iso-8601=seconds' | jc --iso-datetime -p
+{
+  "year": 2022,
+  "month": "Aug",
+  "month_num": 8,
+  "day": 1,
+  "weekday": "Mon",
+  "weekday_num": 1,
+  "hour": 5,
+  "hour_24": 17,
+  "minute": 32,
+  "second": 6,
+  "microsecond": 0,
+  "period": "PM",
+  "utc_offset": "+0000",
+  "day_of_year": 213,
+  "week_of_year": 31,
+  "iso": "2022-08-01T17:32:06+00:00",
+  "timestamp": 1659375126
+}
+```
+
 # Alternative JSON Output
 Most parsers have slightly different output when using the `-r` (Raw) cli option. The Raw output
 is typically used for troubleshooting or in cases where you don't want string to integer/float/bool
