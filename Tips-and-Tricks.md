@@ -318,9 +318,9 @@ $ cat nmap-out.xml | jc --xml -p
 - JWT token strings
 
 ## Example: ISO-8601 Datetime
-
+If your program output contains a standard ISO 8601 datetime string, you can explode all of the datetime parts to a JSON object:
 ```
-$ date --iso-8601=seconds' | jc --iso-datetime -p
+$ date --iso-8601=seconds | jc --iso-datetime -p
 {
   "year": 2022,
   "month": "Aug",
