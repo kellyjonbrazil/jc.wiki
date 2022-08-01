@@ -352,6 +352,8 @@ A couple parsers will output significantly different styles of JSON if the Raw o
 - `env`
 - `history`
 
+## Example: `env` variations
+
 For example, the `env` parser turns each environment variable into its own JSON object and adds all of these objects to a list:
 
 ```
@@ -386,6 +388,8 @@ $ env | jc --env -p -r
 ```
 
 With this output there is no list to iterate over - If you know the name of the key, you can quickly get the value.
+
+## Example: `history` variations
 
 The `history` parser is similar:
 
