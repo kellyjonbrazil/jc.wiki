@@ -280,7 +280,7 @@ $ nmap -sV -oX output.xml avleonov.com | jc --xml -p
 - ISO 8601 Datetimes
 - Unix Timestamps
 - JWT token strings
-- syslog (coming soon)
+- Syslog (coming soon)
 - CEF (coming soon)
 
 ## Example: ISO-8601 Datetime
