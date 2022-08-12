@@ -272,7 +272,7 @@ $ nmap -sV -oX output.xml avleonov.com | jc --xml -p
 ```
 
 # Common String Conversions
-`jc` comes with converters for common strings found program output, files, etc. including:
+`jc` comes with converters for common strings found in program output, files, etc. including:
 
 - URLs
 - IP Addresses (coming soon)
@@ -280,6 +280,8 @@ $ nmap -sV -oX output.xml avleonov.com | jc --xml -p
 - ISO 8601 Datetimes
 - Unix Timestamps
 - JWT token strings
+- syslog (coming soon)
+- CEF (coming soon)
 
 ## Example: ISO-8601 Datetime
 If your program output contains a standard ISO 8601 datetime string, you can explode all of the datetime parts to a JSON object:
